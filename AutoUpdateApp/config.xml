@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<AutoUpdateConfig>
+    <ServerHost>10.1.5.28;10.18.200.21</ServerHost>
+</AutoUpdateConfig>

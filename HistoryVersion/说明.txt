@@ -1,0 +1,3 @@
+log4net.dll、log4net.xml
+Renci.SshNet.dll、Renci.SshNet.xml
+这4个补上才能运行，但是不能放在服务器压缩包里面

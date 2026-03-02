@@ -1,0 +1,33 @@
+# --- 编译输出 (Build Outputs) ---
+[Bb]in/
+[Oo]bj/
+[Rr]elease/
+[Dd]ebug/
+x64/
+x86/
+
+# --- 临时文件与日志 (Logs & Temp) ---
+*.log
+Log/
+LogInfo/
+UpdateLog/
+TEMP/
+*.tmp
+*.bak
+
+# --- Visual Studio 特有文件 ---
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+
+# --- 数据库与本地发布文件 ---
+Pub/net40/
+Pub/SQLite/
+*.db
+*.sqlite
+
+# 测试文件
+/Test/
